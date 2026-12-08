@@ -6,8 +6,6 @@
 
 **[前往 Releases 下载最新 Windows x64 便携包](https://github.com/LLL198/YUMILO-WINDOWS/releases/latest)**
 
-> **版本升级要求**：自 `1.1.1` 起调整产品架构并升级《用户协议》，**`1.1` 以下的旧版本（`1.0.x` / `0.0.x`）已停止支持，必须更新至 `1.1.1` 或更高版本后方可继续使用**。
-
 - 完整解压压缩包后，直接运行根目录下的 `Yumilo.exe`（请保留同目录的 `app` 文件夹，无需额外安装 .NET、MPV 或解码器）。
 - 用户账号、媒体库配置与播放记录独立保存在 `%LOCALAPPDATA%/Yumilo/Windows/`，程序内在线更新或手动解压覆盖均不会清除已有数据。
 - 其他平台下载：[Android 手机/平板版](https://github.com/LLL198/Yumilo/releases/latest) ｜ [Android TV 电视版](https://github.com/LLL198/YUMILO-TV/releases/latest)
